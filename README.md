@@ -1,2 +1,2 @@
-# DS-LAB-2026
-All the experiments in one
+# DS-LAB
+Lab programe
